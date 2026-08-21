@@ -1,0 +1,6 @@
+# Real-Time Encrypted Streaming — Linux proof-of-concept dependencies
+# Only third-party import used by linux_poc_vlc.py and linux_poc_multicast_mpv.py.
+# (subprocess is part of the Python standard library.)
+# Note: these PoC scripts also require the `ffmpeg` binary on PATH, and a media
+# player (VLC / mpv) on the receiving device to view the stream.
+opencv-python>=4.8.0

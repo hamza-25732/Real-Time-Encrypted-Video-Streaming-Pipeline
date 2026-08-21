@@ -1,0 +1,5 @@
+# Real-Time Encrypted Streaming — Python broadcaster dependencies
+# Only third-party import used by stream_sender.py and rsa_encryption.py.
+# (subprocess, socket, struct, os are part of the Python standard library.)
+# Note: the broadcaster also requires the `ffmpeg` binary to be installed and on PATH.
+cryptography>=42.0.0

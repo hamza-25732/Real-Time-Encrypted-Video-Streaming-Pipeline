@@ -1,0 +1,18 @@
+# Normalize line endings: enforce LF in the repository for all text files.
+# Git auto-detects text vs binary and stores text with LF.
+* text=auto eol=lf
+
+# Windows-only scripts must keep CRLF to run correctly.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Explicitly treat known binary assets as binary (never normalized).
+*.png binary
+*.webp binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.jar binary
+*.keystore binary
+*.pem binary

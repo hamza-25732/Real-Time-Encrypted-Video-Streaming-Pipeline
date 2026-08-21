@@ -1,0 +1,19 @@
+# ---------------- Python (python-broadcaster) ----------------
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+
+# ---------------- Android Studio (android-receiver) ----------------
+build/
+.gradle/
+local.properties
+.idea/
+.kotlin/
+*.iml
+
+# ---------------- Secrets ----------------
+# RSA server private key — never commit this
+server_identity.pem
+*.pem
